@@ -1,11 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Landing - Zapatillas</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 </head>
 <body>
-    
+    <main class="page">
+        <div class="page-overlay" aria-hidden="true"></div>
+        <div class="center">
+            <model-viewer
+                id="zapatilla"
+                src="./media/3d/scene.gltf"
+                alt="Zapatilla 3D"
+                camera-controls
+                disable-zoom
+                disable-tap
+                camera-target="auto"
+                camera-orbit="0deg 75deg 6m"
+                field-of-view="45deg"
+                min-field-of-view="45deg"
+                max-field-of-view="45deg"
+                touch-action="pan-y"
+                shadow-intensity="1"
+                exposure="1.05"
+                environment-image="neutral"
+                scale="0.6 0.6 0.6"
+                loading="eager">
+            </model-viewer>
+            <div id="modelStatus" class="status" hidden>
+                No se pudo cargar el modelo. Abre la web con un servidor local (por ejemplo, Live Server o <code>python3 -m http.server</code>).
+            </div>
+        </div>
+
+        <div class="hud" aria-hidden="true">
+            <a class="corner top-left" href="#">
+                <img
+                    class="logo"
+                    alt="Logo"
+                    src="./media/imagenes/Recurso 2-11.png"
+                />
+            </a>
+
+            <a class="corner top-right" data-corner="top-right" href="./todo.html">VER TODO</a>
+            <a class="corner bottom-left" data-corner="bottom-left" href="https://mindblog.cargo.site/" target="_blank" rel="noopener noreferrer">MIND BLOG</a>
+            <a class="corner bottom-right" data-corner="bottom-right" href="./pdp.html">SEE THIS PRODUCT</a>
+        </div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>
