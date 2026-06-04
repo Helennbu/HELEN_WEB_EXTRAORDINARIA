@@ -69,8 +69,8 @@
  }
  
  model-viewer {
-    width: min(92vw, 920px);
-    height: min(78svh, 740px);
+   width: min(96vw, 1240px);
+   height: min(86svh, 860px);
      background: transparent;
      border-radius: 28px;
      outline: none;
@@ -164,6 +164,10 @@
  }
  
  @media (max-width: 520px) {
+    body {
+        overflow: hidden;
+    }
+
      model-viewer {
          width: 92vw;
          height: 62svh;
@@ -177,12 +181,32 @@
      .brand span { display: none; }
  }
 
+@media (max-width: 1024px) {
+    body:not(.pdp):not(.todo) {
+        overflow: hidden;
+        overscroll-behavior: none;
+    }
+}
+
 body.pdp {
     background: #ffffff;
     color: #111111;
     overflow: auto;
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 300;
+}
+
+body.todo {
+    background: #ffffff;
+    color: #111111;
+    overflow: auto;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 300;
+}
+
+body.todo a {
+    color: inherit;
+    text-decoration: none;
 }
 
 body.pdp a {
@@ -591,4 +615,239 @@ body.pdp a {
     .pdp-gallery__thumbs {
         grid-template-columns: repeat(4, 1fr);
     }
+}
+
+.todo-main {
+    padding-top: 0px;
+}
+
+.todo-video {
+    background: #000000;
+}
+
+.todo-video__el {
+    width: 100%;
+    height: calc(100svh - 88px);
+    display: block;
+    object-fit: contain;
+}
+
+.todo-section {
+    padding-top: 38px;
+    padding-bottom: 38px;
+}
+
+.todo-grid-wrap {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.todo-grid {
+    --bs-gutter-x: 10px;
+    --bs-gutter-y: 10px;
+}
+
+.todo-section__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.todo-title {
+    margin: 0;
+    font-family: "Chakra Petch", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    font-weight: 300;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    font-size: 18px;
+}
+
+.todo-card {
+    display: block;
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.10);
+    overflow: hidden;
+    background: #ffffff;
+    transition: transform 140ms ease, border-color 140ms ease;
+}
+
+.todo-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(0, 0, 0, 0.22);
+}
+
+.todo-card__media {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    background: #f2f2f2;
+    overflow: hidden;
+}
+
+.todo-card__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.todo-card__body {
+    padding: 12px 12px 14px;
+}
+
+.todo-card__name {
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 4px;
+}
+
+.todo-card__price {
+    font-size: 13px;
+    color: rgba(0, 0, 0, 0.62);
+}
+
+.todo-banner {
+    width: 100%;
+    background: #000000;
+}
+
+.todo-banner__inner {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+.todo-banner__stage {
+    position: relative;
+    width: 100%;
+    height: min(82svh, 760px);
+    display: grid;
+    place-items: center;
+    padding: 22px 18px;
+    overflow: hidden;
+}
+
+.todo-banner__bg-logo {
+    position: absolute;
+    inset: 0;
+    background: url("../media/imagenes/Recurso 2-11.png") center / min(118vw, 1200px) auto no-repeat;
+    opacity: 0.42;
+    filter: brightness(1.4);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.todo-banner__stage::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(900px 420px at 50% 55%, rgba(255, 64, 120, 0.10), transparent 65%),
+        radial-gradient(520px 320px at 50% 50%, rgba(255, 255, 255, 0.06), transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.todo-banner__stage::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.06) 0px,
+        rgba(255, 255, 255, 0.06) 1px,
+        transparent 1px,
+        transparent 6px
+    );
+    opacity: 0.10;
+    mix-blend-mode: screen;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.todo-banner__model {
+    width: min(96vw, 1240px);
+    height: 100%;
+    background: transparent;
+    outline: none;
+    z-index: 2;
+    filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.6));
+}
+
+.todo-banner__overlay {
+    position: absolute;
+    inset: 0;
+    padding: 18px 18px;
+    pointer-events: none;
+    z-index: 2;
+    font-family: "Chakra Petch", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.todo-banner__hud {
+    position: absolute;
+    line-height: 1.4;
+    text-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
+    white-space: nowrap;
+}
+
+.todo-banner__hud--tl { top: 14px; left: 14px; }
+.todo-banner__hud--tr { top: 14px; right: 14px; text-align: right; }
+.todo-banner__hud--bl { bottom: 14px; left: 14px; }
+.todo-banner__hud--br { bottom: 14px; right: 14px; text-align: right; }
+
+.todo-banner__muted {
+    opacity: 0.78;
+    letter-spacing: 0.10em;
+}
+
+.todo-banner__center {
+    position: absolute;
+    left: 50%;
+    bottom: 26px;
+    transform: translateX(-50%);
+    width: min(54vw, 420px);
+    display: grid;
+    place-items: center;
+    z-index: 3;
+}
+
+.todo-banner__center-logo {
+    width: 100%;
+    height: auto;
+    filter: invert(1);
+    opacity: 0.92;
+    display: block;
+}
+
+@media (max-width: 1024px) {
+    .todo-banner__stage {
+        height: min(66svh, 560px);
+    }
+}
+
+@media (max-width: 600px) {
+    .todo-banner__stage {
+        height: min(56svh, 480px);
+        padding: 16px 12px;
+    }
+
+    .todo-banner__center {
+        width: min(70vw, 360px);
+        bottom: 18px;
+    }
+}
+
+.todo-fullimage {
+    width: 100%;
+}
+
+.todo-fullimage__img {
+    width: 100%;
+    height: auto;
+    display: block;
 }

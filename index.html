@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Landing - Zapatillas</title>
     <link rel="stylesheet" href="./css/styles.css">
+    <script>
+        self.ModelViewerElement = self.ModelViewerElement || {};
+        self.ModelViewerElement.meshoptDecoderLocation = 'https://cdn.jsdelivr.net/npm/meshoptimizer/meshopt_decoder.js';
+    </script>
     <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 </head>
 <body>
@@ -13,21 +17,24 @@
         <div class="center">
             <model-viewer
                 id="zapatilla"
-                src="./media/3d/scene.gltf"
+                src="./media/3d/scene.gltf?v=12"
                 alt="Zapatilla 3D"
                 camera-controls
+                disable-pan
                 disable-zoom
                 disable-tap
                 camera-target="auto"
-                camera-orbit="0deg 75deg 6m"
+                camera-orbit="0deg 75deg 100%"
+                min-camera-orbit="auto auto 100%"
+                max-camera-orbit="auto auto 100%"
                 field-of-view="45deg"
                 min-field-of-view="45deg"
                 max-field-of-view="45deg"
-                touch-action="pan-y"
-                shadow-intensity="1"
+                touch-action="none"
+                shadow-intensity="0"
+                shadow-softness="0"
                 exposure="1.05"
                 environment-image="neutral"
-                scale="0.6 0.6 0.6"
                 loading="eager">
             </model-viewer>
             <div id="modelStatus" class="status" hidden>
