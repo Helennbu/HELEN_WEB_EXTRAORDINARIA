@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto - PDP</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="pdp">
+    <header class="pdp-header">
+        <nav class="pdp-nav">
+            <a class="pdp-nav__logo" href="index.html" aria-label="Nike Mind - Inicio">
+                <img src="media/imagenes/Recurso 2-11.png" alt="Nike Mind">
+            </a>
+            <div class="pdp-nav__links">
+                <a href="todo.html">Ver todo</a>
+                <a href="index.html">Nike Mind</a>
+                <a href="https://mindblog.cargo.site/" target="_blank" rel="noopener noreferrer">Mind Blog</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pdp-main">
+        <section class="pdp-grid" aria-label="Producto">
+            <div class="pdp-left">
+                <div class="pdp-gallery">
+                    <div class="pdp-gallery__main">
+                        <img id="pdpMainImage" src="./media/imagenes/1.jpeg" alt="Foto de producto">
+                    </div>
+
+                    <div class="pdp-gallery__thumbs" role="list" aria-label="Galería de imágenes">
+                        <button class="pdp-thumb is-active" type="button" data-src="./media/imagenes/1.jpeg" aria-label="Ver imagen 1">
+                            <img src="./media/imagenes/1.jpeg" alt="">
+                        </button>
+                        <button class="pdp-thumb" type="button" data-src="./media/imagenes/2.jpeg" aria-label="Ver imagen 2">
+                            <img src="./media/imagenes/2.jpeg" alt="">
+                        </button>
+                        <button class="pdp-thumb" type="button" data-src="./media/imagenes/3.jpeg" aria-label="Ver imagen 3">
+                            <img src="./media/imagenes/3.jpeg" alt="">
+                        </button>
+                        <button class="pdp-thumb" type="button" data-src="./media/imagenes/4.jpeg" aria-label="Ver imagen 4">
+                            <img src="./media/imagenes/4.jpeg" alt="">
+                        </button>
+                        <button class="pdp-thumb" type="button" data-src="./media/imagenes/5.jpeg" aria-label="Ver imagen 5">
+                            <img src="./media/imagenes/5.jpeg" alt="">
+                        </button>
+                        <button class="pdp-thumb" type="button" data-src="./media/imagenes/6.jpeg" aria-label="Ver imagen 6">
+                            <img src="./media/imagenes/6.jpeg" alt="">
+                        </button>
+                        <button class="pdp-thumb" type="button" data-src="./media/imagenes/7.jpeg" aria-label="Ver imagen 7">
+                            <img src="./media/imagenes/7.jpeg" alt="">
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="pdp-right" aria-label="Información del producto">
+                <h1 class="pdp-title">Nike Mind 001</h1>
+                <p class="pdp-subtitle">Las zapatillas que conectan coon tu mente.</p>
+                <p class="pdp-price">89,99 €</p>
+
+                <div class="pdp-block">
+                    <h2 class="pdp-section-title">Seleccionar color</h2>
+                    <div class="pdp-color-grid" role="group" aria-label="Color">
+                        <button class="pdp-color is-selected" type="button" aria-label="Color 1" data-color="#111111">
+                            <span class="pdp-color__swatch" style="background:#111111"></span>
+                        </button>
+                        <button class="pdp-color" type="button" aria-label="Color 2" data-color="#c94b4b">
+                            <span class="pdp-color__swatch" style="background:#c94b4b"></span>
+                        </button>
+                        <button class="pdp-color" type="button" aria-label="Color 3" data-color="#2d6cdf">
+                            <span class="pdp-color__swatch" style="background:#2d6cdf"></span>
+                        </button>
+                        <button class="pdp-color" type="button" aria-label="Color 4" data-color="#2f9e44">
+                            <span class="pdp-color__swatch" style="background:#2f9e44"></span>
+                        </button>
+                        <button class="pdp-color" type="button" aria-label="Color 5" data-color="#f2c94c">
+                            <span class="pdp-color__swatch" style="background:#f2c94c"></span>
+                        </button>
+                        <button class="pdp-color" type="button" aria-label="Color 6" data-color="#7c3aed">
+                            <span class="pdp-color__swatch" style="background:#7c3aed"></span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="pdp-block">
+                    <div class="pdp-row">
+                        <h2 class="pdp-section-title">Selecciona tu talla</h2>
+                        <button id="sizeGuideToggle" class="pdp-size-guide" type="button" aria-expanded="false" aria-controls="sizeGuidePanel">
+                            Guía de tallas
+                        </button>
+                    </div>
+                    <p class="pdp-help">
+                        Ajuste ceñido: si prefieres un ajuste un poco más holgado, te recomendamos que pidas media talla más
+                    </p>
+
+                    <div id="sizeGuidePanel" class="pdp-size-guide-panel" hidden>
+                        <div class="pdp-size-guide-panel__inner">
+                            <div class="pdp-size-grid" role="group" aria-label="Tallas">
+                                <button class="pdp-size" type="button">EU 36</button>
+                                <button class="pdp-size" type="button">EU 36.5</button>
+                                <button class="pdp-size" type="button">EU 37.5</button>
+                                <button class="pdp-size" type="button">EU 38</button>
+                                <button class="pdp-size" type="button">EU 38.5</button>
+                                <button class="pdp-size" type="button">EU 39</button>
+                                <button class="pdp-size" type="button">EU 40</button>
+                                <button class="pdp-size" type="button">EU 40.5</button>
+                                <button class="pdp-size" type="button">EU 41</button>
+                                <button class="pdp-size" type="button">EU 42</button>
+                                <button class="pdp-size" type="button">EU 42.5</button>
+                                <button class="pdp-size" type="button">EU 43</button>
+                                <button class="pdp-size" type="button">EU 44</button>
+                                <button class="pdp-size" type="button">EU 44.5</button>
+                                <button class="pdp-size" type="button">EU 45</button>
+                                <button class="pdp-size" type="button">EU 45.5</button>
+                                <button class="pdp-size" type="button">EU 46</button>
+                                <button class="pdp-size" type="button">EU 47</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pdp-cta">
+                        <button class="pdp-add" type="button">Añadir a la cesta</button>
+                    </div>
+                </div>
+
+                <div class="pdp-block">
+                    <h2 class="pdp-about-title">Mas sobre las Nike Mind</h2>
+                    <p class="pdp-help">
+                        Nike Mind combina un diseño minimalista con materiales ligeros para acompañarte en el dia a dia.
+                        Su suela flexible y el ajuste comodo hacen que se adapten facilmente al ritmo de la ciudad, mientras
+                        que los detalles tecnicos aportan estabilidad en cada paso.
+                    </p>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="pdp-footer">
+        <div class="pdp-footer__inner">
+            <div class="pdp-footer__cols">
+                <div class="pdp-footer__col">
+                    <h3>Ayuda</h3>
+                    <a href="#">Estado del pedido</a>
+                    <a href="#">Envíos y entregas</a>
+                    <a href="#">Devoluciones</a>
+                    <a href="#">Formas de pago</a>
+                    <a href="#">Contacto</a>
+                </div>
+                <div class="pdp-footer__col">
+                    <h3>Empresa</h3>
+                    <a href="#">Sobre nosotros</a>
+                    <a href="#">Tiendas</a>
+                    <a href="#">Sostenibilidad</a>
+                    <a href="#">Prensa</a>
+                    <a href="#">Afiliados</a>
+                </div>
+                <div class="pdp-footer__col">
+                    <h3>Legal</h3>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Términos</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Accesibilidad</a>
+                    <a href="#">Preferencias</a>
+                </div>
+            </div>
+
+            <div class="pdp-footer__bottom">
+                <div class="pdp-footer__spacer"></div>
+                <img class="pdp-footer__logo" src="media/imagenes/Recurso 2-11.png" alt="Nike Mind">
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./scriptpdp.js"></script>
+</body>
+</html>
